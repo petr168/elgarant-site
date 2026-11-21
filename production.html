@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Производство - ЭЛ ГАРАНТ</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Используем те же стили, что и на главной */
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        :root { --gold: #C5A059; --dark: #121212; --light: #F9F9F9; --text: #444444; }
+        body { background-color: var(--light); color: var(--text); font-family: 'Inter', sans-serif; overflow-x: hidden; }
+        h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; font-weight: 300; }
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 40px; }
+
+        /* Шапка (копия) */
+        .header { background-color: rgba(18, 18, 18, 0.95); backdrop-filter: blur(10px); padding: 15px 0; position: fixed; width: 100%; top: 0; z-index: 1000; border-bottom: 1px solid rgba(197, 160, 89, 0.2); }
+        .header .container-fluid { display: flex; justify-content: space-between; align-items: center; padding: 0 50px; width: 100%; }
+        .header-contacts { display: flex; flex-direction: column; gap: 4px; color: #fff; font-size: 12px; line-height: 1.4; letter-spacing: 0.5px; }
+        .header-contacts a { color: #fff; text-decoration: none; transition: color 0.3s; }
+        .header-contacts a:hover { color: var(--gold); }
+        .nav { display: flex; gap: 30px; }
+        .nav a { color: #fff; text-decoration: none; font-size: 12px; transition: color 0.3s; text-transform: uppercase; letter-spacing: 2px; }
+        .nav a:hover { color: var(--gold); }
+        .logo img { height: 50px; width: auto; display: block; }
+
+        /* Основной контент */
+        .page-content { padding-top: 160px; padding-bottom: 100px; }
+        .page-title { font-size: 48px; color: var(--dark); margin-bottom: 60px; text-align: center; text-transform: uppercase; letter-spacing: 3px; }
+        .page-title::after { content: ''; display: block; width: 40px; height: 1px; background-color: var(--gold); margin: 25px auto 0; }
+
+        .text-block { max-width: 900px; margin: 0 auto; font-size: 17px; line-height: 2; color: var(--text); text-align: justify; }
+        .text-block p { margin-bottom: 25px; }
+        .text-block strong { color: var(--dark); font-weight: 500; }
+
+        /* Футер (упрощенный) */
+        .footer { background-color: var(--dark); color: #fff; padding: 40px 0; text-align: center; border-top: 1px solid rgba(197, 160, 89, 0.2); margin-top: 100px; }
+        .footer p { color: #777; font-size: 14px; }
+
+        @media (max-width: 768px) {
+            .header .container-fluid { flex-direction: column; gap: 15px; padding: 0 20px; }
+            .header-contacts { text-align: center; align-items: center; }
+            .nav { flex-wrap: wrap; justify-content: center; gap: 15px; }
+            .page-title { font-size: 32px; }
+            .container { padding: 0 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="container-fluid">
+            <div class="header-contacts">
+                <div><a href="tel:+79135120330">+7 (913) 512-03-30</a></div>
+                <div><a href="tel:+79504047676">+7 (950) 404-76-76</a></div>
+                <div><a href="mailto:elgarant_@mail.ru">elgarant_@mail.ru</a></div>
+                <div><a href="mailto:79504047676@mail.ru">79504047676@mail.ru</a></div>
+            </div>
+            <nav class="nav">
+                <a href="index.html">О компании</a>
+                <a href="production.html">Производство</a>
+                <a href="index.html#objects">Объекты</a>
+                <a href="index.html#calc">Расчет</a>
+                <a href="index.html#contacts">Контакты</a>
+            </nav>
+            <a href="index.html" class="logo">
+                <img src="image.jpeg" alt="ЭЛ ГАРАНТ">
+            </a>
+        </div>
+    </header>
+
+    <!-- КОНТЕНТ -->
+    <section class="page-content">
+        <div class="container">
+            <h1 class="page-title">Производство металлокаркасов</h1>
+            <div class="text-block" data-aos="fade-up">
+                <p>Металлокаркас — это основа любого современного ангара, склада или производственного цеха. От того, насколько качественно изготовлены несущие конструкции, зависит прочность всего здания и скорость его монтажа. Наша компания изготавливает металлокаркасы по проектной документации заказчика. Мы делаем как полный комплект конструкций, так и отдельные элементы.</p>
+
+                <p>Производство идет по чертежам КМ, КМД и техническим заданиям. В работе используем колонны, сварные балки, ригели, связи, распорки и фахверки. Все элементы изготавливаются под конкретный объект: будь то ангар, логистический комплекс или торговое здание. На каждом этапе контролируем геометрию и качество сварных соединений. Это нужно, чтобы на стройплощадке не возникало проблем при сборке.</p>
+
+                <p>Работаем как с генеральными подрядчиками, так и напрямую с заводами и застройщиками. Если нужно, производство можно разбить на этапы и поставлять конструкции по графику строительства. Размеры пролетов, высота здания и нагрузки учитываются еще на стадии проектирования. Благодаря этому заказчик получает готовый комплект, который полностью соответствует проекту.</p>
+
+                <p>Компания «ЭЛ ГАРАНТ» изготавливает как отдельные металлоконструкции, так и полный комплект каркаса здания. В поставку входят несущие колонны, балки покрытия, подкрановые балки, фермы, вертикальные и горизонтальные связи, распорки, закладные элементы и лестницы. Такой подход позволяет получить все изделия у одного производителя и быть уверенным в их совместимости.</p>
+
+                <p>Стоимость производства металлокаркаса зависит от объема конструкций, сложности проекта, марки стали и требований к защитным покрытиям. Для подготовки точного расчета достаточно прислать проект КМ, КМД или комплект рабочих чертежей. После анализа документации мы подготовим коммерческое предложение с указанием сроков изготовления и условий поставки.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 ООО «ЭЛ ГАРАНТ». Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 100,
+        });
+    </script>
+</body>
+</html>
