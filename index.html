@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ЭЛ ГАРАНТ - Строительно-монтажные работы</title>
-    <link rel="icon" type="image/jpeg" href="image.jpeg">
+    <link rel="icon" type="image/png" href="image.png">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,7 +46,7 @@
         .header {
             background-color: var(--dark);
             backdrop-filter: blur(10px);
-            padding: 15px 0;
+            padding: 5px 0; /* Уменьшили отступы, чтобы логотип не раздувал шапку */
             position: fixed;
             width: 100%;
             top: 0;
@@ -100,10 +100,17 @@
             color: var(--gold);
         }
 
+        /* Увеличенный логотип */
         .logo img {
-            height: 50px;
+            height: 85px; 
             width: auto;
             display: block;
+            filter: drop-shadow(0 0 15px rgba(197, 160, 89, 0.4)); 
+            transition: filter 0.3s ease;
+        }
+
+        .logo img:hover {
+            filter: drop-shadow(0 0 25px rgba(197, 160, 89, 0.7));
         }
 
         .hero {
@@ -114,7 +121,7 @@
             justify-content: center;
             text-align: center;
             color: #fff;
-            padding-top: 80px;
+            padding-top: 100px; /* Чуть больше отступа, так как шапка стала выше */
         }
 
         .hero-content {
@@ -214,11 +221,11 @@
         }
 
         .about-text {
-            font-size: 17px;
-            line-height: 2.2;
+            font-size: 16px;
+            line-height: 2;
             color: var(--muted-text);
             text-align: left;
-            max-width: 500px;
+            max-width: 600px;
         }
 
         .about-text strong {
@@ -228,7 +235,7 @@
         }
 
         .about-text p {
-            margin-bottom: 30px;
+            margin-bottom: 25px;
         }
 
         .about-image {
@@ -411,64 +418,6 @@
             color: var(--dark);
         }
 
-        .ref-services {
-            background-color: var(--dark);
-            padding: 100px 0;
-            border-top: 1px solid #333;
-            color: #fff;
-        }
-        
-        .ref-header {
-            text-align: center;
-            margin-bottom: 60px;
-        }
-
-        .ref-header h3 {
-            font-size: 36px;
-            color: #fff;
-            margin-bottom: 20px;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
-
-        .ref-header p {
-            font-size: 18px;
-            color: var(--muted-text);
-            max-width: 800px;
-            margin: 0 auto;
-            line-height: 1.8;
-        }
-
-        .ref-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-        }
-
-        .ref-item {
-            padding: 30px;
-            background: #1e1e1e;
-            border-left: 3px solid var(--gold);
-            transition: transform 0.3s, background 0.3s;
-        }
-
-        .ref-item:hover {
-            transform: translateY(-5px);
-            background: #252525;
-        }
-
-        .ref-item h4 {
-            font-size: 18px;
-            color: var(--gold);
-            margin-bottom: 10px;
-        }
-
-        .ref-item p {
-            font-size: 14px;
-            color: #aaa;
-            line-height: 1.6;
-        }
-
         .contacts-section {
             background-color: var(--dark);
             color: #fff;
@@ -588,7 +537,7 @@
             .section-title { font-size: 28px; }
             .gallery-item { height: 300px; }
             section { padding: 100px 0; }
-            .ref-header h3 { font-size: 28px; }
+            .logo img { height: 60px; }
         }
     </style>
 </head>
@@ -610,7 +559,7 @@
                 <a href="#contacts">Контакты</a>
             </nav>
             <a href="index.html" class="logo">
-                <img src="image.jpeg" alt="ЭЛ ГАРАНТ">
+                <img src="image.png" alt="ЭЛ ГАРАНТ">
             </a>
         </div>
     </header>
@@ -628,9 +577,9 @@
             <h2 class="section-title">О компании</h2>
             <div class="about-wrapper">
                 <div class="about-text">
-                    <p><strong>ООО «ЭЛ ГАРАНТ»</strong> - компания, которая специализируется на строительно-монтажных работах каркасных сооружений. Мы возводим быстровозводимые ангары, склады и производственные помещения, а также выполняем монтаж и пуско-наладку инженерного оборудования.</p>
-                    <p>С 15 февраля 2021 года мы выполнили большой объем работ на промышленных объектах России. Среди наших проектов - сотрудничество с «Роснефтью», «Норникелем» и «Русалом». Мы закрываем полный цикл: от логистики до настройки инженерных систем. География работ - вся Россия.</p>
-                    <p>Отдельно скажу про качество и сроки. У нас работают опытные инженеры и монтажники, которые прошли обучение и знают нормы охраны труда. Если мы обозначили дату сдачи, объект будет сдан в срок.</p>
+                    <p><strong>ООО «ЭЛ ГАРАНТ»</strong> на протяжении более 5 лет осуществляет выполнение монтажных и пусконаладочных работ по установке каркасно-тентовых ангаров с инженерным оборудованием. Компания имеет подтверждённый опыт реализации проектов для крупнейших промышленных предприятий, включая подразделения ПАО «НК “Роснефть”», ПАО «ГМК “Норильский никель”», ООО «Удоканская медь», ОК РУСАЛ, ПАО «Газпром» и других отраслевых лидеров. Накопленная экспертиза позволяет учитывать специфику производственной среды и формировать решения, адаптированные под задачи конкретного объекта.</p>
+                    <p>Производство ангаров осуществляется в соответствии с ТУ 5282-002-44949627-2011; продукция имеет Сертификат соответствия № РОСС RU.АГ63.Н00073. Проектирование конструкций выполняется с соблюдением требований СНиП 2.01.07-85* «Нагрузки и воздействия» с учётом климатических и географических условий района установки.</p>
+                    <p>Ключевым фактором обеспечения качества и безопасности работ является квалификация персонала. В штате компании - инженеры и монтажные бригады, специализирующиеся на работах с каркасно-тентовыми конструкциями и инженерными системами. Все специалисты имеют профильное образование, подтверждённый опыт работы на промышленных объектах, действующие удостоверения по охране труда и промышленной безопасности, а также допуски к работам на высоте и к монтажу инженерных систем. Контроль квалификации персонала и соблюдение технологических регламентов обеспечивают гарантированное соответствие результатов работ установленным требованиям на всех этапах - от проектирования до сдачи объекта в эксплуатацию.</p>
                 </div>
                 <div class="about-image">
                     <img src="team.jpg" alt="Команда ЭЛ ГАРАНТ">
@@ -690,48 +639,15 @@
         </div>
     </section>
 
-    <section class="ref-services" id="logistics">
-        <div class="container fade-up" data-aos="fade-up">
-            <div class="ref-header">
-                <h3>Услуги грузоперевозок в рефрижераторах</h3>
-                <p>Помимо строительно-монтажных работ, наша компания осуществляет автомобильные грузоперевозки с помощью рефрижераторов (20 тонн). Обеспечиваем сохранность груза при строгом соблюдении температурного режима на всей дистанции следования.</p>
-            </div>
-            <div class="ref-grid">
-                <div class="ref-item">
-                    <h4>Молочная продукция</h4>
-                    <p>Сыры, молоко, йогурты, мороженое и другие продукты, требующие холода.</p>
-                </div>
-                <div class="ref-item">
-                    <h4>Медикаменты</h4>
-                    <p>Лекарства и препараты, чувствительные к перепадам температур.</p>
-                </div>
-                <div class="ref-item">
-                    <h4>Мясо и полуфабрикаты</h4>
-                    <p>Замороженная и охлажденная продукция, требующая строгого режима.</p>
-                </div>
-                <div class="ref-item">
-                    <h4>Рыба и морепродукты</h4>
-                    <p>Соблюдение температурного режима от -25 до +25 градусов.</p>
-                </div>
-                <div class="ref-item">
-                    <h4>Овощи и фрукты</h4>
-                    <p>Свежие и замороженные продукты, сохраняющие свежесть в пути.</p>
-                </div>
-                <div class="ref-item">
-                    <h4>Кондитерские изделия</h4>
-                    <p>Торты, пирожные и другие сладости, требующие прохлады.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <section class="contacts-section" id="contacts">
         <div class="container fade-up" data-aos="fade-up">
             <h2 class="section-title">Свяжитесь с нами</h2>
             <div class="footer-grid">
                 <div class="footer-col">
-                    <h4>Адрес</h4>
-                    <p>655158, Республика Хакасия,<br>г. Черногорск, ул. Советская, д. 74, кв. 12</p>
+                    <h4>Юридический адрес</h4>
+                    <p>655158, Республика Хакасия, г. Черногорск, ул. Советская, д. 74, кв. 12</p>
+                    <h4 style="margin-top: 20px;">Фактический адрес</h4>
+                    <p>662608, Красноярский край, г. Минусинск, ул. Штабная, д.39, стр.1</p>
                 </div>
                 <div class="footer-col">
                     <h4>Контакты</h4>
