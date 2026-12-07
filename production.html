@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Производство металлокаркасов — ЭЛ ГАРАНТ</title>
-    <meta name="description" content="Производство металлокаркасов по чертежам КМ, КМД и техническим заданиям. ООО «ЭЛ ГАРАНТ».">
-    <meta name="theme-color" content="#1b1b1b">
+    <title>Производство - ЭЛ ГАРАНТ</title>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +12,7 @@
     <style>
         /* Используем те же стили, что и на главной */
         * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
-        :root { --gold: #C5A059; --dark: #1b1b1b; --light: #1b1b1b; --text: #c4c4c4; }
+        :root { --gold: #C5A059; --dark: #121212; --light: #F9F9F9; --text: #444444; }
         body { background-color: var(--light); color: var(--text); font-family: 'Inter', sans-serif; overflow-x: hidden; }
         h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; font-weight: 300; }
         .container { max-width: 1400px; margin: 0 auto; padding: 0 40px; }
@@ -32,29 +30,24 @@
 
         /* Основной контент */
         .page-content { padding-top: 160px; padding-bottom: 100px; }
-        .page-title { font-size: 48px; color: #fff; margin-bottom: 60px; text-align: center; text-transform: uppercase; letter-spacing: 3px; }
+        .page-title { font-size: 48px; color: var(--dark); margin-bottom: 60px; text-align: center; text-transform: uppercase; letter-spacing: 3px; }
         .page-title::after { content: ''; display: block; width: 40px; height: 1px; background-color: var(--gold); margin: 25px auto 0; }
 
         .text-block { max-width: 900px; margin: 0 auto; font-size: 17px; line-height: 2; color: var(--text); text-align: justify; }
         .text-block p { margin-bottom: 25px; }
-        .text-block strong { color: #fff; font-weight: 500; }
+        .text-block strong { color: var(--dark); font-weight: 500; }
 
         /* Футер (упрощенный) */
         .footer { background-color: var(--dark); color: #fff; padding: 40px 0; text-align: center; border-top: 1px solid rgba(197, 160, 89, 0.2); margin-top: 100px; }
         .footer p { color: #777; font-size: 14px; }
 
         @media (max-width: 768px) {
-            .header .container-fluid { flex-direction: row; flex-wrap: wrap; gap: 10px 18px; padding: 8px 18px; }
-            .header-contacts { text-align: left; align-items: flex-start; font-size: 11px; }
-            .nav { order: 3; width: 100%; flex-wrap: nowrap; justify-content: flex-start; gap: 18px; overflow-x: auto; padding: 8px 0; }
-            .nav a { white-space: nowrap; font-size: 10px; }
-            .logo { margin-left: auto; }
+            .header .container-fluid { flex-direction: column; gap: 15px; padding: 0 20px; }
+            .header-contacts { text-align: center; align-items: center; }
+            .nav { flex-wrap: wrap; justify-content: center; gap: 15px; }
             .page-title { font-size: 32px; }
             .container { padding: 0 20px; }
-            .page-content { padding-top: 135px; }
-            .text-block { font-size: 15px; line-height: 1.8; text-align: left; }
         }
-        @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }
     </style>
 </head>
 <body>
@@ -76,7 +69,7 @@
                 <a href="index.html#contacts">Контакты</a>
             </nav>
             <a href="index.html" class="logo">
-                <img src="image.png" alt="ЭЛ ГАРАНТ">
+                <img src="image.jpeg" alt="ЭЛ ГАРАНТ">
             </a>
         </div>
     </header>
@@ -110,11 +103,7 @@
     <script>
         AOS.init({
             once: true,
-            offset: 90,
-            duration: 950,
-            easing: 'ease-out-cubic',
-            delay: 0,
-            anchorPlacement: 'top-bottom'
+            offset: 100,
         });
     </script>
 </body>
