@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ЭЛ ГАРАНТ - Строительно-монтажные работы</title>
+    <title>ЭЛ ГАРАНТ — монтаж каркасно-тентовых сооружений</title>
+    <meta name="description" content="ООО «ЭЛ ГАРАНТ»: монтаж каркасно-тентовых ангаров, металлоконструкций и инженерных систем для промышленных объектов. С 2021 года.">
+    <meta name="theme-color" content="#121212">
     <link rel="icon" type="image/png" href="image.png">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
@@ -38,8 +39,6 @@
         .btn:active { transform: translateY(1px); }
 
         section { padding: 160px 0; }
-        .fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
-        .fade-up.aos-animate { opacity: 1; transform: translateY(0); }
         .section-title { text-align: center; font-size: 42px; margin-bottom: 80px; color: #fff; text-transform: uppercase; letter-spacing: 3px; }
         .section-title::after { content: ''; display: block; width: 40px; height: 1px; background-color: var(--gold); margin: 25px auto 0; }
 
@@ -52,6 +51,11 @@
         .about-image::after { content: ''; position: absolute; top: 25px; left: 25px; right: 25px; bottom: 25px; border: 1px solid rgba(197, 160, 89, 0.4); pointer-events: none; }
         .about-image img { width: 100%; height: auto; display: block; object-fit: cover; }
 
+        .trust-section { background: #181818; padding: 80px 0; border-top: 1px solid rgba(197,160,89,.18); border-bottom: 1px solid rgba(197,160,89,.18); }
+        .trust-section .section-title { font-size: 28px; margin-bottom: 45px; }
+        .trust-list { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 22px 42px; }
+        .trust-list span { color: #d7d0c3; font-family: "Montserrat", sans-serif; font-size: 15px; letter-spacing: 1.4px; text-align: center; }
+        .trust-note { color: var(--muted-text); text-align: center; font-size: 13px; margin-top: 30px; }
         .objects { background-color: var(--dark); }
         .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px; }
         .gallery-item { position: relative; overflow: hidden; height: 450px; }
@@ -95,7 +99,7 @@
         .footer-bottom { text-align: center; padding-top: 40px; border-top: 1px solid #333; color: #777; font-size: 12px; letter-spacing: 1px; }
 
         @media (max-width: 1024px) {
-            .gallery { grid-template-columns: 1fr; }
+            .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
             .footer-grid { grid-template-columns: 1fr; gap: 40px; }
             .about-wrapper { grid-template-columns: 1fr; gap: 50px; }
             .about-text { max-width: 100%; }
@@ -103,17 +107,29 @@
         }
 
         @media (max-width: 768px) {
-            .header .container-fluid { flex-direction: column; gap: 15px; padding: 0 20px; }
-            .header-contacts { text-align: center; align-items: center; }
-            .nav { flex-wrap: wrap; justify-content: center; gap: 15px; }
+            .header { position: sticky; }
+            .header .container-fluid { flex-direction: row; flex-wrap: wrap; gap: 10px 18px; padding: 8px 18px; }
+            .header-contacts { text-align: left; align-items: flex-start; font-size: 11px; }
+            .nav { order: 3; width: 100%; flex-wrap: nowrap; justify-content: flex-start; gap: 18px; overflow-x: auto; padding: 8px 0; }
+            .nav a { white-space: nowrap; font-size: 10px; }
+            .logo { margin-left: auto; }
+            .gallery { grid-template-columns: 1fr; }
+            .container { padding-left: 20px; padding-right: 20px; }
             .hero h1 { font-size: 32px; }
             .hero p { font-size: 16px; }
             .hero { height: auto; padding: 140px 0 80px 0; background-attachment: scroll; }
             .section-title { font-size: 28px; }
             .gallery-item { height: 300px; }
             section { padding: 100px 0; }
-            .logo img { height: 60px; }
+            .logo img { height: 52px; }
+            .hero { min-height: 560px; }
+            .hero h1 { font-size: clamp(27px, 7vw, 36px); }
+            .calc-form-card { padding: 28px 20px; }
         }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+        }
+        a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
     </style>
 </head>
 <body>
@@ -148,7 +164,7 @@
     </section>
 
     <section class="about" id="about">
-        <div class="container fade-up" data-aos="fade-up">
+        <div class="container">
             <h2 class="section-title">О компании</h2>
             <div class="about-wrapper">
                 <div class="about-text">
@@ -157,26 +173,36 @@
                     <p>Ключевым фактором обеспечения качества и безопасности работ является квалификация персонала. В штате компании - инженеры и монтажные бригады, специализирующиеся на работах с каркасно-тентовыми конструкциями и инженерными системами. Все специалисты имеют профильное образование, подтверждённый опыт работы на промышленных объектах, действующие удостоверения по охране труда и промышленной безопасности, а также допуски к работам на высоте и к монтажу инженерных систем. Контроль квалификации персонала и соблюдение технологических регламентов обеспечивают гарантированное соответствие результатов работ установленным требованиям на всех этапах - от проектирования до сдачи объекта в эксплуатацию.</p>
                 </div>
                 <div class="about-image">
-                    <img src="team.jpg" alt="Команда ЭЛ ГАРАНТ">
+                    <img src="team.jpg" alt="Команда ЭЛ ГАРАНТ" loading="lazy">
                 </div>
             </div>
         </div>
     </section>
 
+    <section class="trust-section" aria-label="Опыт работы с промышленными заказчиками">
+        <div class="container">
+            <h2 class="section-title">Опыт работы с ведущими компаниями</h2>
+            <div class="trust-list">
+                <span>РОСНЕФТЬ</span><span>ГАЗПРОМ</span><span>РУСАЛ</span><span>НОРИЛЬСКИЙ НИКЕЛЬ</span><span>УДОКАНСКАЯ МЕДЬ</span>
+            </div>
+            <p class="trust-note">Опыт реализации проектов для предприятий нефтегазовой, горнодобывающей и промышленной отраслей</p>
+        </div>
+    </section>
+
     <section class="objects" id="objects">
-        <div class="container fade-up" data-aos="fade-up">
+        <div class="container">
             <h2 class="section-title">Наши объекты</h2>
             <div class="gallery">
                 <div class="gallery-item">
-                    <img src="obj1.jpg" alt="Объект 1">
+                    <img src="obj1.jpg" alt="Объект 1" loading="lazy">
                     <div class="gallery-caption">Каркасно-тентовый ангар 18x20м</div>
                 </div>
                 <div class="gallery-item">
-                    <img src="obj2.jpg" alt="Объект 2">
+                    <img src="obj2.jpg" alt="Объект 2" loading="lazy">
                     <div class="gallery-caption">Монтаж инженерных систем</div>
                 </div>
                 <div class="gallery-item">
-                    <img src="obj3.jpg" alt="Объект 3">
+                    <img src="obj3.jpg" alt="Объект 3" loading="lazy">
                     <div class="gallery-caption">Быстровозводимое сооружение</div>
                 </div>
             </div>
@@ -184,7 +210,7 @@
     </section>
 
     <section class="calculation-section" id="calc">
-        <div class="container fade-up" data-aos="fade-up">
+        <div class="container">
             <div class="calc-wrapper">
                 <div class="calc-text">
                     <h3>Что нужно для расчета?</h3>
@@ -195,13 +221,13 @@
                     <p>Заполните форму, и мы свяжемся с вами в ближайшее время.</p>
                     <form>
                         <div class="form-group">
-                            <input type="text" placeholder="Ваше имя" required>
+                            <input type="text" name="name" placeholder="Ваше имя" required>
                         </div>
                         <div class="form-group">
-                            <input type="tel" placeholder="Телефон" required>
+                            <input type="tel" name="phone" placeholder="Телефон" required>
                         </div>
                         <div class="form-group">
-                            <textarea rows="3" placeholder="Кратко опишите задачу"></textarea>
+                            <textarea name="message" rows="3" placeholder="Кратко опишите задачу"></textarea>
                         </div>
                         <div class="file-upload-wrapper">
                             <input type="file" id="file-upload" name="file">
@@ -215,7 +241,7 @@
     </section>
 
     <section class="contacts-section" id="contacts">
-        <div class="container fade-up" data-aos="fade-up">
+        <div class="container">
             <h2 class="section-title">Свяжитесь с нами</h2>
             <div class="footer-grid">
                 <div class="footer-col">
@@ -255,9 +281,27 @@
         </div>
     </section>
 
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
     <script>
-        AOS.init({ once: true, offset: 100 });
+        document.querySelectorAll('form').forEach((form) => {
+            form.addEventListener('submit', (event) => {
+                event.preventDefault();
+                if (!form.reportValidity()) return;
+                const data = new FormData(form);
+                const isProject = Boolean(form.querySelector('input[type="file"]'));
+                const subject = isProject ? 'Заявка на расчет проекта' : 'Заявка на обратный звонок';
+                const lines = [
+                    'Имя: ' + (data.get('name') || ''),
+                    'Телефон: ' + (data.get('phone') || ''),
+                    'Задача: ' + (data.get('message') || '')
+                ];
+                if (isProject && form.querySelector('input[type="file"]').files.length) {
+                    lines.push('Выбранный файл: ' + form.querySelector('input[type="file"]').files[0].name);
+                    lines.push('Прикрепите файл к письму вручную.');
+                }
+                window.location.href = 'mailto:elgarant_@mail.ru?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+            });
+        });
     </script>
 </body>
 </html>
